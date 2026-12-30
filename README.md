@@ -1,10 +1,6 @@
-# RutaCombi V2.5 · Rediseño de interfaz
+# RutaCombi V2.3 · Planificador comunitario
 
-Aplicación web progresiva para publicar, revisar y consultar rutas comunitarias. Esta versión incorpora una actualización visual responsive inspirada en las referencias de diseño: jerarquía más clara, tarjetas refinadas, encabezado azul marino y navegación móvil optimizada. Incluye autenticación Supabase, PostgreSQL con RLS, mapa Leaflet/OpenStreetMap, geolocalización local, búsqueda de destinos y planificador multimodal experimental.
-
-## Actualización de interfaz
-
-Este paquete de actualización no incluye `config.js` intencionalmente: conserva el archivo `config.js` que ya tienes configurado con tu proyecto Supabase. Reemplaza los demás archivos del sitio por los incluidos aquí.
+Aplicación web progresiva para publicar, revisar y consultar rutas comunitarias. Incluye autenticación Supabase, PostgreSQL con RLS, mapa Leaflet/OpenStreetMap, geolocalización local, búsqueda de destinos y planificador multimodal experimental.
 
 ## Configuración y puesta en marcha
 
@@ -50,10 +46,3 @@ Las rutas de combi se calculan a partir de los puntos que aporta la comunidad; p
 - `sw.js`: caché PWA versionada.
 - `manifest.webmanifest`: instalación como app.
 - `SUPABASE_SETUP.md`: guía de backend y despliegue.
-
-
-## Actualización V2.5 — mapa limpio
-- Mapa base CARTO Positron: fondo claro, calles y etiquetas con menos ruido visual.
-- Recorridos con trazos más finos y suaves.
-- Solo se destacan los puntos de inicio y fin de cada recorrido; las paradas intermedias siguen disponibles en la ficha emergente de la ruta.
-- El trazador de rutas utiliza el mismo mapa base simplificado.
