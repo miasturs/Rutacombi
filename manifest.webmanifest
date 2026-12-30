@@ -1,0 +1,17 @@
+{
+  "name": "RutaCombi · Movilidad comunitaria",
+  "short_name": "RutaCombi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "assets/rutacombi-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
