@@ -188,4 +188,4 @@ submitRoute=async function(){
     ?sb.from("transbus_routes").update({nombre:name.replace(editing.codigo+" ",""),points,color:selectedColor}).eq("id",editing.id).select("id")
     :sb.rpc("admin_update_route",{target:editing.id,p_name:name,p_type:$("#routeType").value||editing.type,p_color:selectedColor,p_points:points})));
 };
-start();
+
