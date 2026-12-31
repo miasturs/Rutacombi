@@ -18,13 +18,48 @@ function setDestination(p,label){
   if(destinationMarker)mapInstance.removeLayer(destinationMarker);
   destinationMarker=L.marker([+p.lat,+p.lng],{icon:pin("#E11D48")}).addTo(mapInstance);
 }
+// ---- Pines y ficha de lugar ----
+const PI_PLACE={museo:"M4 9l8-5 8 5M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18",estadio:"M12 4a8 8 0 1 0 0 16a8 8 0 0 0 0-16M7 6q5 6 0 12M17 6q-5 6 0 12",parque:"M12 3l6 9h-3l4 5H5l4-5H6zM12 17v4",mercado:"M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0",iglesia:"M12 3v6M9 6h6M6 21v-9l6-3 6 3v9z",universidad:"M2 9l10-5 10 5-10 5zM6 11v5q6 4 12 0v-5",terminal:"M6 4h12v13H6zM6 11h12M8 20v-3M16 20v-3",punto_referencia:"M12 8a4 4 0 1 0 0 8a4 4 0 0 0 0-8"};
+const PLACE_CATS=["museo","parque","naturaleza","zoologico","estadio","mercado","centro_comercial","iglesia","universidad","terminal","plaza","centro_historico","centro_cultural","malecon","mirador","punto_referencia"];
+const ALIAS={naturaleza:"parque",zoologico:"parque",centro_comercial:"mercado",centro_cultural:"museo"};
+const svg=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const placeSvg=c=>svg(PI_PLACE[ALIAS[c]||c]||PI_PLACE.punto_referencia);
+const catName=c=>({zoologico:"Zoológico",centro_historico:"Centro histórico",malecon:"Malecón"})[c]||(c||"lugar").replace(/_/g," ").replace(/^./,x=>x.toUpperCase());
+const placeIcon=c=>L.divIcon({className:"place-pin",html:`<i></i><b>${placeSvg(c)}</b>`,iconSize:[34,44],iconAnchor:[17,40]});
+const savedPlaces=()=>{try{return JSON.parse(localStorage.getItem("rc_saved"))||[]}catch(_){return[]}};
+const routesAt=p=>cachedRoutes.filter(r=>r.status==="approved"&&(p.rutas?.length?p.rutas.includes(String(r.id)):validPoints(r).length>1&&lineDistance({lat:+p.lat,lng:+p.lng},validPoints(r))<=300));
+
+function closePlace(){
+  document.querySelectorAll(".place-card.open").forEach(c=>{c.classList.remove("open");c.parentElement.classList.remove("place-open");setTimeout(()=>c.remove(),320)});
+  document.querySelectorAll(".place-pin.sel").forEach(e=>e.classList.remove("sel"));
+}
+function openPlace(p,m){
+  closePlace();
+  const wrap=mapInstance.getContainer().parentElement,c=document.createElement("section"),cat=catName(p.categoria);
+  const fotos=p.fotos?.length?p.fotos:p.imagen?[p.imagen]:[];
+  c.className="place-card";
+  c.innerHTML=`<div class="pc-grab"></div><div class="place-media">${fotos.length?`<div class="place-photos">${fotos.map(u=>`<img src="${esc(u)}" alt="${esc(p.nombre)}">`).join("")}</div>`:`<div class="place-ph">${placeSvg(p.categoria)}</div>`}<button data-a="close" aria-label="Cerrar">✕</button><span>${placeSvg(p.categoria)}${esc(cat)}</span></div><h2>${esc(p.nombre)}</h2><small>${esc([cat,p.direccion?.split(",")[1]?.trim()].filter(Boolean).join(" • "))}</small><p>${esc(p.descripcion_corta||"")}</p>${p.direccion?`<address>📍 ${esc(p.direccion)}</address>`:""}<div class="place-actions"><button class="btn primary" data-a="go">Cómo llegar</button><button class="btn" data-a="routes">${I(PI.bus)}Rutas que pasan</button><button class="btn${savedPlaces().includes(p.id)?" on":""}" data-a="save" aria-label="Guardar">${svg("M6 4h12v16l-6-4-6 4z")}</button><button class="btn" data-a="share" aria-label="Compartir">${I(PI.share)}</button></div><div class="place-routes" hidden></div>`;
+  c.onclick=e=>{
+    const b=e.target.closest("button");if(!b)return;const a=b.dataset.a;
+    if(a==="close")closePlace();
+    else if(a==="go"){closePlace();setDestination(p,p.nombre);planTrip()}
+    else if(a==="save"){const s=savedPlaces(),on=!s.includes(p.id);try{localStorage.setItem("rc_saved",JSON.stringify(on?[...s,p.id]:s.filter(x=>x!==p.id)))}catch(_){}b.classList.toggle("on",on);toast(on?"Lugar guardado":"Quitado de guardados")}
+    else if(a==="share"){const t=`${p.nombre} – https://www.google.com/maps?q=${p.lat},${p.lng}`;navigator.share?navigator.share({text:t}).catch(()=>{}):navigator.clipboard?.writeText(t).then(()=>toast("Copiado"))}
+    else if(a==="routes"){const box=c.querySelector(".place-routes");box.hidden=!box.hidden;box.innerHTML=routesAt(p).map(r=>`<button data-r="${esc(r.id)}">${I(PI.bus)}${esc(r.name)}</button>`).join("")||"<p>Aún no hay rutas registradas aquí.</p>";if(!box.hidden)box.scrollIntoView({behavior:"smooth",block:"nearest"})}
+    else if(b.dataset.r){const r=cachedRoutes.find(x=>String(x.id)===b.dataset.r),pts=validPoints(r);if(pts.length<2)return toast("Ruta sin recorrido trazado");closePlace();clearPlannedLayers();const line=L.polyline(pts.map(q=>[q.lat,q.lng]),{color:r.color,weight:6}).addTo(mapInstance);plannedLayers.push(line);mapInstance.fitBounds(line.getBounds().pad(.2))}
+  };
+  let y=null;c.onpointerdown=e=>y=e.target.closest(".pc-grab")?e.clientY:null;c.onpointerup=e=>{if(y!==null&&e.clientY-y>40)closePlace()};
+  c.ontouchstart=e=>e.stopPropagation();
+  wrap.append(c);wrap.classList.add("place-open");m.getElement().classList.add("sel");
+  mapInstance.panInside(m.getLatLng(),{paddingTopLeft:[40,170],paddingBottomRight:[40,Math.min(c.offsetHeight+100,mapInstance.getSize().y-220)]});
+  c.offsetHeight;requestAnimationFrame(()=>c.classList.add("open"));
+}
 initMap=function(){
   base.initMap();if(!mapInstance)return;
-  places.filter(p=>p.lat!=null).forEach(p=>L.circleMarker([p.lat,p.lng],{radius:6,color:"#fff",weight:2,fillColor:"#0F172A",fillOpacity:.9}).addTo(mapInstance)
-    .bindPopup(`${p.imagen?`<img src="${esc(p.imagen)}" width="200" alt="">`:""}<b>${esc(p.nombre)}</b><br>${esc(p.descripcion_corta)}<br><button class="btn primary" data-go="${esc(p.id)}">Cómo llegar</button>`));
-  mapInstance.on("popupopen",e=>{const b=e.popup.getElement().querySelector("[data-go]");if(b)b.onclick=()=>{const p=places.find(x=>x.id===b.dataset.go);mapInstance.closePopup();setDestination(p,p.nombre);planTrip()}});
+  places.filter(p=>p.lat!=null).forEach(p=>{const m=L.marker([+p.lat,+p.lng],{icon:placeIcon(p.categoria),title:p.nombre}).addTo(mapInstance);m.on("click",()=>openPlace(p,m))});
+  mapInstance.on("click",closePlace);
   // Pulsación larga en celular (clic derecho en computadora)
-  mapInstance.on("contextmenu",e=>{setDestination(e.latlng,"Punto elegido");planTrip()});
+  mapInstance.on("contextmenu",e=>{closePlace();setDestination(e.latlng,"Punto elegido");planTrip()});
 };
 searchDestination=async function(){
   const q=norm($("#destinationInput")?.value),p=q&&places.find(x=>x.lat!=null&&[x.nombre,...(x.aliases||[])].some(a=>norm(a).includes(q)));
@@ -101,16 +136,33 @@ const done=async({data,error})=>{
   if(!data||data.length===0)return toast("Sin permiso o falta ejecutar el SQL nuevo");
   editing=null;draft=[];draftName="";await refresh("admin");toast("Cambios guardados");
 };
-async function editPlace(id){
-  const p=places.find(x=>x.id===id)||{},data={};
-  for(const [key,label] of [["nombre","Nombre"],["categoria","Categoría"],["descripcion_corta","Descripción"],["direccion","Dirección"]]){
-    const v=prompt(label,p[key]??"");if(v===null)return;data[key]=v.trim();
-  }
-  const c=prompt("Coordenadas: latitud, longitud",p.lat!=null?`${p.lat}, ${p.lng}`:"");if(c===null)return;
-  const [lat,lng]=c.split(",").map(Number);
-  if(!data.nombre||(c.trim()&&!(Number.isFinite(lat)&&Number.isFinite(lng))))return toast("Revisa el nombre y las coordenadas");
-  Object.assign(data,{lat:c.trim()?lat:null,lng:c.trim()?lng:null});
-  done(await(id?sb.from("places").update(data).eq("id",id):sb.from("places").insert({id:crypto.randomUUID(),...data})).select("id"));
+async function uploadPhoto(file){
+  const img=await createImageBitmap(file),s=Math.min(1,1200/Math.max(img.width,img.height));
+  const c=Object.assign(document.createElement("canvas"),{width:img.width*s,height:img.height*s});
+  c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+  const blob=await new Promise(ok=>c.toBlob(ok,"image/jpeg",.82)),path=crypto.randomUUID()+".jpg",store=sb.storage.from("lugares");
+  const{error}=await store.upload(path,blob,{contentType:"image/jpeg"});if(error)throw error;
+  return store.getPublicUrl(path).data.publicUrl;
+}
+function editPlace(id){
+  const p=places.find(x=>x.id===id)||{},fotos=p.fotos?.length?[...p.fotos]:p.imagen?[p.imagen]:[],v=$("#view");let idx=0;
+  const field=(label,name,val,extra="")=>`<label>${label}<input name="${name}" value="${esc(String(val??""))}" ${extra}></label>`;
+  window.scrollTo(0,0);
+  v.innerHTML=`<div class="edit-head"><button type="button" data-back aria-label="Volver">←</button><h2>${id?"Editar":"Agregar"} lugar</h2></div><form class="card place-form">${field("Nombre del lugar","nombre",p.nombre,"required")}<label>Categoría<select name="categoria">${[...new Set([...PLACE_CATS,p.categoria].filter(Boolean))].map(c=>`<option value="${esc(c)}"${c===p.categoria?" selected":""}>${esc(catName(c))}</option>`).join("")}</select></label>${field("Dirección / Ubicación","direccion",p.direccion)}<label>Descripción<textarea name="descripcion_corta" rows="3">${esc(p.descripcion_corta||"")}</textarea></label><b>Coordenadas</b><div class="two">${field("Latitud","lat",p.lat,'type="number" step="any"')}${field("Longitud","lng",p.lng,'type="number" step="any"')}</div><b>Fotos del lugar</b><div class="thumbs"></div><input type="file" accept="image/*" hidden><b>Rutas que pasan por aquí</b><details class="multi"><summary></summary>${cachedRoutes.filter(r=>r.status==="approved").map(r=>`<label><input type="checkbox" value="${esc(r.id)}" data-s="${esc(r.codigo||r.name)}"${p.rutas?.includes(String(r.id))?" checked":""}>${esc(r.name)}</label>`).join("")}</details><button class="btn primary wide">Guardar cambios</button><button type="button" class="btn wide" data-back>Cancelar</button></form>`;
+  const form=v.querySelector("form"),thumbs=form.querySelector(".thumbs"),file=form.querySelector("[type=file]"),multi=form.querySelector(".multi");
+  const picked=()=>[...multi.querySelectorAll(":checked")];
+  const chips=()=>multi.querySelector("summary").innerHTML=picked().map(i=>`<span>${esc(i.dataset.s)}</span>`).join("")||"Selecciona rutas";
+  const paint=()=>thumbs.innerHTML=fotos.map((u,i)=>`<div><img src="${esc(u)}" alt=""><button type="button" data-ed="${i}" aria-label="Cambiar foto">✎</button><button type="button" data-x="${i}" aria-label="Quitar foto">✕</button></div>`).join("")+`<button type="button" class="add" data-ed="">＋ Agregar foto</button>`;
+  chips();paint();multi.onchange=chips;
+  v.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>renderPage());
+  thumbs.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.x!==undefined){fotos.splice(+b.dataset.x,1);return paint()}idx=b.dataset.ed===""?fotos.length:+b.dataset.ed;file.click()};
+  file.onchange=async()=>{if(!file.files[0])return;toast("Subiendo foto…");try{fotos[idx]=await uploadPhoto(file.files[0]);paint();toast("Foto lista")}catch(e){toast("No se pudo subir: "+e.message)}file.value=""};
+  form.onsubmit=async e=>{
+    e.preventDefault();const d=Object.fromEntries(new FormData(form)),lat=d.lat===""?null:+d.lat,lng=d.lng===""?null:+d.lng;
+    if(!d.nombre.trim()||(lat===null)!==(lng===null))return toast("Revisa el nombre y las coordenadas");
+    Object.assign(d,{lat,lng,fotos,imagen:fotos[0]||"",rutas:picked().map(i=>i.value)});
+    done(await(id?sb.from("places").update(d).eq("id",id):sb.from("places").insert({id:crypto.randomUUID(),...d})).select("id"));
+  };
 }
 function editRoute(kind,id){
   const r=cachedRoutes.find(x=>x.id===id);editing={kind,id,type:r.transport_type,codigo:r.codigo};
