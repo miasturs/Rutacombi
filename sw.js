@@ -1,4 +1,4 @@
-const CACHE="rutacombi-shell-v3.1.0";
+const CACHE="rutacombi-shell-v3.5.0";
 const CORE=["./","./index.html","./styles.css","./config.js","./app.js","./manifest.webmanifest","./assets/rutacombi-logo.png"];
 
 self.addEventListener("install",event=>event.waitUntil(
