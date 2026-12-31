@@ -1,0 +1,572 @@
+[
+  {
+    "id": "parque-museo-la-venta",
+    "nombre": "Parque Museo La Venta",
+    "categoria": "museo",
+    "descripcion_corta": "Museo al aire libre con monumentos olmecas y cabezas colosales junto a la Laguna de las Ilusiones.",
+    "direccion": "Blvd. Adolfo Ruiz Cortines S/N, Villahermosa, Tab",
+    "lat": 18.00185433,
+    "lng": -92.93407763,
+    "aliases": [
+      "La Venta",
+      "museo La Venta",
+      "cabezas olmecas",
+      "cabezas colosales"
+    ],
+    "fuente_url": "https://www.facebook.com/152147548242771",
+    "imagen": "imagenes/parque-museo-la-venta.jpg",
+    "imagen_fuente": "https://www.virtual-trip.fr/parque-museo-la-venta-villahermosa/"
+  },
+  {
+    "id": "yumka",
+    "nombre": "Yumká",
+    "categoria": "zoologico",
+    "descripcion_corta": "Centro de interpretación y convivencia con la naturaleza: selva, sabana, aviario y fauna de Tabasco.",
+    "direccion": "Ranchería Las Barrancas s/n, Centro, Tabasco",
+    "lat": 18.00051162,
+    "lng": -92.80407105,
+    "aliases": [
+      "Yumka",
+      "zoológico",
+      "zoologico",
+      "safari"
+    ],
+    "fuente_url": "http://www.yumka.org/",
+    "imagen": "imagenes/yumka.jpg",
+    "imagen_fuente": "https://mexicotrip.mx/explora-la-deliciosa-cocina-de-villahermosa-4-platillos-tabasquenos-imperdibles"
+  },
+  {
+    "id": "parque-tomas-garrido-canabal",
+    "nombre": "Parque Tomás Garrido Canabal",
+    "categoria": "parque",
+    "descripcion_corta": "Parque emblemático junto a la Laguna de las Ilusiones, con áreas verdes, mirador y espacios recreativos.",
+    "direccion": "Blvd. Adolfo Ruiz Cortines 1602, Villahermosa, Tab",
+    "lat": 17.99921674,
+    "lng": -92.93799983,
+    "aliases": [
+      "Tomás Garrido",
+      "Tomas Garrido",
+      "parque Garrido"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/parque-tomas-garrido-canabal.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/que-hacer-en-villahermosa-en-dia-de-lluvia/"
+  },
+  {
+    "id": "laguna-de-las-ilusiones",
+    "nombre": "Laguna de las Ilusiones",
+    "categoria": "naturaleza",
+    "descripcion_corta": "Laguna urbana rodeada de parques; punto de referencia y paseo en la zona de Tabasco 2000 / Ruiz Cortines.",
+    "direccion": "Zona de la Laguna de las Ilusiones, Villahermosa, Tabasco",
+    "lat": 18.00026895,
+    "lng": -92.93380057,
+    "aliases": [
+      "la laguna",
+      "laguna Ilusiones"
+    ],
+    "fuente_url": "https://www.facebook.com/379165132195142",
+    "imagen": "imagenes/laguna-de-las-ilusiones.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/"
+  },
+  {
+    "id": "casa-de-los-azulejos",
+    "nombre": "Casa de los Azulejos",
+    "categoria": "museo",
+    "descripcion_corta": "Museo de Historia de Tabasco en una casona histórica del centro, sobre Av. 27 de Febrero.",
+    "direccion": "Av. 27 de Febrero, Centro, Villahermosa, Tabasco",
+    "lat": 17.98833308,
+    "lng": -92.91843677,
+    "aliases": [
+      "Museo de Historia de Tabasco",
+      "Azulejos"
+    ],
+    "fuente_url": "https://www.facebook.com/132328536940253",
+    "imagen": "imagenes/casa-de-los-azulejos.jpg",
+    "imagen_fuente": "https://www.mexicodesconocido.com.mx/casa-de-los-azulejos-tabasco.html"
+  },
+  {
+    "id": "museo-regional-de-antropologia-carlos-pellicer",
+    "nombre": "Museo Regional de Antropología Carlos Pellicer Cámara",
+    "categoria": "museo",
+    "descripcion_corta": "Museo de antropología e historia regional, zona CICOM, junto al Periférico Carlos Pellicer.",
+    "direccion": "Perif. Carlos Pellicer Cámara 511, Villahermosa, Tab",
+    "lat": 17.97908784,
+    "lng": -92.92343539,
+    "aliases": [
+      "Museo de Antropología",
+      "museo Pellicer",
+      "CICOM"
+    ],
+    "fuente_url": "https://www.facebook.com/122446831200778",
+    "imagen": "imagenes/museo-regional-de-antropologia-carlos-pellicer.jpg",
+    "imagen_fuente": "https://foodandtravel.mx/viajes/destinos-mexico/que-hacer-en-villahermosa-7-atractivos-que-debes-conocer/"
+  },
+  {
+    "id": "catedral-del-senor-de-tabasco",
+    "nombre": "Catedral del Señor de Tabasco",
+    "categoria": "iglesia",
+    "descripcion_corta": "Catedral de Villahermosa, sobre Av. Paseo Tabasco, referencia del centro.",
+    "direccion": "Av Paseo Tabasco 606, Villahermosa, Tab",
+    "lat": 17.98953001,
+    "lng": -92.92822451,
+    "aliases": [
+      "catedral",
+      "Señor de Tabasco"
+    ],
+    "fuente_url": "https://www.facebook.com/1009297659180975",
+    "imagen": "imagenes/catedral-del-senor-de-tabasco.jpg",
+    "imagen_fuente": "https://www.posta.com.mx/mexico/la-catedral-del-senor-de-tabasco-es-de-las-mas-altas-de-mexico-esto-se-sabe/v-vl2114523"
+  },
+  {
+    "id": "zona-luz",
+    "nombre": "Zona Luz",
+    "categoria": "centro_historico",
+    "descripcion_corta": "Centro histórico y Barrio Mágico: corredor peatonal, casonas y comercio en el primer cuadro.",
+    "direccion": "Centro histórico, Villahermosa, Tabasco",
+    "lat": 17.99114191,
+    "lng": -92.91876221,
+    "aliases": [
+      "centro histórico",
+      "Barrio Mágico",
+      "Zona Remodelada"
+    ],
+    "fuente_url": "https://www.facebook.com/1604401486549614",
+    "imagen": "imagenes/zona-luz.jpg",
+    "imagen_fuente": "https://www.diariodetabasco.mx/villahermosa/2026/12/17/lluvias-reducen-afluencia-de-consumidores-en-barrio-magico-confian-comerciantes-en-repunte-de-90-en-ventas-para-navidad/"
+  },
+  {
+    "id": "malecon-carlos-a-madrazo",
+    "nombre": "Malecón Carlos A. Madrazo",
+    "categoria": "malecon",
+    "descripcion_corta": "Paseo junto al río Grijalva en el centro; referencia para rutas que van al mercado y Gaviotas.",
+    "direccion": "Av. Francisco I. Madero 101, Villahermosa, Tab",
+    "lat": 17.98718174,
+    "lng": -92.91788058,
+    "aliases": [
+      "malecón",
+      "malecon",
+      "río Grijalva"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/malecon-carlos-a-madrazo.jpg",
+    "imagen_fuente": "https://elmomentotabasco.mx/estados/tabasco/2024/02/06/lanchitas-en-el-rio-grijalva-podrian-regresar-al-malecon-carlos-a-madrazo/"
+  },
+  {
+    "id": "mercado-pino-suarez",
+    "nombre": "Mercado Público José María Pino Suárez",
+    "categoria": "mercado",
+    "descripcion_corta": "Mercado principal de Villahermosa y punto de convergencia de muchas rutas de combis y camiones.",
+    "direccion": "Delegacional 6, Av. José María Pino Suárez 702, Villahermosa, Tab",
+    "lat": 17.99636006,
+    "lng": -92.91440504,
+    "aliases": [
+      "mercado Pino Suárez",
+      "Pino Suárez",
+      "el mercado"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/mercado-pino-suarez.jpg",
+    "imagen_fuente": "https://elmomentotabasco.mx/estados/tabasco/2026/01/13/mercado-de-villahermosa-tradicion-sabores-y-cultura-en-un-solo-lugar/"
+  },
+  {
+    "id": "mercado-provisional-casa-blanca",
+    "nombre": "Mercado Provisional Casa Blanca",
+    "categoria": "mercado",
+    "descripcion_corta": "Mercado provisional de Casa Blanca; destino anunciado de la ruta S02 de Movitab.",
+    "direccion": "Casa Blanca, Villahermosa, Tabasco",
+    "lat": 18.00087372,
+    "lng": -92.91290806,
+    "aliases": [
+      "mercado provisional",
+      "Casa Blanca"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/mercado-provisional-casa-blanca.jpg",
+    "imagen_fuente": "https://www.xevt.com/tabasco/supervisa-evaristo-rehabilitacion-del-mercado-provisional-de-casa-blanca/96400"
+  },
+  {
+    "id": "parque-la-choca",
+    "nombre": "Parque La Choca",
+    "categoria": "parque",
+    "descripcion_corta": "Parque amplio en Tabasco 2000 / Paseo Tabasco, con canchas, áreas de ejercicio y anfiteatro.",
+    "direccion": "Av. Paseo Tabasco 1998, Villahermosa, Tabasco",
+    "lat": 18.00360011,
+    "lng": -92.95186552,
+    "aliases": [
+      "La Choca",
+      "parque Paseo Tabasco"
+    ],
+    "fuente_url": "https://www.facebook.com/107426824869813",
+    "imagen": "imagenes/parque-la-choca.jpg",
+    "imagen_fuente": "https://lachispadetabasco.com/tabasco/cronica-donde-late-la-verdadera-riqueza-de-tabasco-encuentro-con-el-pueblo/"
+  },
+  {
+    "id": "parque-guayabal",
+    "nombre": "Parque Guayabal",
+    "categoria": "parque",
+    "descripcion_corta": "Parque de la colonia Guayabal, referencia de rutas del sur del centro.",
+    "direccion": "Av 16 de Septiembre 617, Villahermosa, Tab",
+    "lat": 17.97203781,
+    "lng": -92.92579941,
+    "aliases": [
+      "Guayabal"
+    ],
+    "fuente_url": null,
+    "imagen": null,
+    "imagen_fuente": null
+  },
+  {
+    "id": "museo-papagayo",
+    "nombre": "Museo Interactivo Papagayo",
+    "categoria": "museo",
+    "descripcion_corta": "Museo interactivo infantil y familiar sobre prolongación de Paseo Usumacinta.",
+    "direccion": "Prolongacion de Paseo Usumacinta 2005 Ranchería Emiliano Zapata, Centro, Tab",
+    "lat": 18.00603464,
+    "lng": -92.96613306,
+    "aliases": [
+      "Papagayo",
+      "museo interactivo"
+    ],
+    "fuente_url": "https://www.facebook.com/1987181724666545",
+    "imagen": "imagenes/museo-papagayo.jpg",
+    "imagen_fuente": "https://elmomentotabasco.mx/estados/tabasco/2025/03/25/museo-interactivo-papagayo-se-prepara-para-atraer-a-mas-visitantes-durante-semana-santa/"
+  },
+  {
+    "id": "planetario-tabasco-2000",
+    "nombre": "Planetario Tabasco 2000",
+    "categoria": "centro_cultural",
+    "descripcion_corta": "Planetario y espacio cultural en la zona Tabasco 2000, junto a Galerías Tabasco.",
+    "direccion": "Av. Planetario, Villahermosa, Tab",
+    "lat": 17.99938324,
+    "lng": -92.94592115,
+    "aliases": [
+      "planetario",
+      "Tabasco 2000"
+    ],
+    "fuente_url": "https://www.facebook.com/332948673416112",
+    "imagen": "imagenes/planetario-tabasco-2000.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/reabrira-sus-puertas-el-planetario-tabasco-2000/"
+  },
+  {
+    "id": "estadio-centenario-27-de-febrero",
+    "nombre": "Estadio Centenario 27 de Febrero",
+    "categoria": "estadio",
+    "descripcion_corta": "Estadio de béisbol en la Ciudad Deportiva; casa del béisbol tabasqueño.",
+    "direccion": "Circuito Deportivo, Ciudad Deportiva, Villahermosa, Tabasco",
+    "lat": 17.97698772,
+    "lng": -92.94402454,
+    "aliases": [
+      "Centenario",
+      "parque de béisbol",
+      "estadio de béisbol",
+      "Olmecas"
+    ],
+    "fuente_url": "https://www.facebook.com/114469598241744",
+    "imagen": "imagenes/estadio-centenario-27-de-febrero.jpg",
+    "imagen_fuente": "https://www.milb.com/news/olmecas-grandes-figuras-sobre-el-diamante-del-centenario"
+  },
+  {
+    "id": "terminal-ado-villahermosa",
+    "nombre": "Terminal ADO Villahermosa",
+    "categoria": "terminal",
+    "descripcion_corta": "Central camionera / terminal de autobuses ADO de Villahermosa.",
+    "direccion": "Villahermosa, Tabasco",
+    "lat": 17.99662233,
+    "lng": -92.92171256,
+    "aliases": [
+      "ADO",
+      "central camionera",
+      "terminal de autobuses"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/terminal-ado-villahermosa.jpg",
+    "imagen_fuente": "https://patadepato.com/category/중남미/"
+  },
+  {
+    "id": "ujat-zona-de-la-cultura",
+    "nombre": "UJAT Zona de la Cultura",
+    "categoria": "universidad",
+    "descripcion_corta": "Campus principal de la Universidad Juárez Autónoma de Tabasco sobre Av. Universidad.",
+    "direccion": "Av. Universidad s/n, Zona de la Cultura, Villahermosa, Tabasco",
+    "lat": 18.00797166,
+    "lng": -92.92474667,
+    "aliases": [
+      "UJAT",
+      "universidad",
+      "Zona de la Cultura"
+    ],
+    "fuente_url": "https://www.facebook.com/139957239359875",
+    "imagen": "imagenes/ujat-zona-de-la-cultura.jpg",
+    "imagen_fuente": "https://ahoratabasco.com/artifices-impulsa-cultura-en-villahermosa/"
+  },
+  {
+    "id": "plaza-las-americas",
+    "nombre": "Plaza Las Américas",
+    "categoria": "centro_comercial",
+    "descripcion_corta": "Centro comercial sobre Av. Ramón Mendoza, referencia de rutas de Indeco / Tierra Colorada.",
+    "direccion": "Av. Prof. Ramón Mendoza Herrera 102, Villahermosa, Tabasco",
+    "lat": 18.01382323,
+    "lng": -92.91906754,
+    "aliases": [
+      "Las Américas",
+      "plaza Americas"
+    ],
+    "fuente_url": "https://www.facebook.com/112402400129138",
+    "imagen": "imagenes/plaza-las-americas.jpg",
+    "imagen_fuente": "https://sumainmobiliaria.mx/listing/amplio-local-comercial-en-renta-en-plaza-las-americas-de-villahermosa-tabasco/"
+  },
+  {
+    "id": "galerias-tabasco",
+    "nombre": "Galerías Tabasco",
+    "categoria": "centro_comercial",
+    "descripcion_corta": "Centro comercial en Tabasco 2000, junto al Planetario.",
+    "direccion": "Av. Planetario 21, Villahermosa, Tabasco",
+    "lat": 18.00038086,
+    "lng": -92.9472504,
+    "aliases": [
+      "Galerías",
+      "Galerias Tabasco"
+    ],
+    "fuente_url": "https://www.facebook.com/968452089904422",
+    "imagen": "imagenes/galerias-tabasco.jpg",
+    "imagen_fuente": "https://buildyourdreams.ltd/wp-new.php?cid=202&cs=liverpool+plaza+cristal+villahermosa+tabasco&g=16"
+  },
+  {
+    "id": "europlaza",
+    "nombre": "Europlaza",
+    "categoria": "centro_comercial",
+    "descripcion_corta": "Centro comercial sobre Blvd. Adolfo Ruiz Cortines, salida a Cárdenas.",
+    "direccion": "Blvd. Adolfo Ruiz Cortines 1840, Villahermosa, Tab",
+    "lat": 17.98874149,
+    "lng": -92.96488035,
+    "aliases": [
+      "Europlaza Villahermosa"
+    ],
+    "fuente_url": "https://www.facebook.com/103011612205816",
+    "imagen": "imagenes/europlaza.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/europlaza-creciendo-e-innovando/"
+  },
+  {
+    "id": "parque-tabasco",
+    "nombre": "Parque Tabasco",
+    "categoria": "parque",
+    "descripcion_corta": "Recinto ferial y de eventos de Villahermosa, sede de la Feria Tabasco.",
+    "direccion": "Villahermosa, Tabasco",
+    "lat": 18.007276255114,
+    "lng": -92.96364387997,
+    "aliases": [
+      "feria",
+      "Feria Tabasco",
+      "recinto ferial"
+    ],
+    "fuente_url": "https://www.facebook.com/412931639516716",
+    "imagen": "imagenes/parque-tabasco.jpg",
+    "imagen_fuente": "https://eltabasqueno.com/tag/dora-maria/"
+  },
+  {
+    "id": "quinta-grijalva",
+    "nombre": "Centro Cultural Quinta Grijalva",
+    "categoria": "centro_cultural",
+    "descripcion_corta": "Quinta histórica y centro cultural junto a Paseo Tabasco / Catedral.",
+    "direccion": "Quinta Grijalva, Villahermosa, Tab",
+    "lat": 17.9916027,
+    "lng": -92.92840101,
+    "aliases": [
+      "Quinta Grijalva"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/quinta-grijalva.jpg",
+    "imagen_fuente": "https://elmomentotabasco.mx/estados/tabasco/2024/10/08/la-quinta-grijalva-se-oficializa-como-centro-cultural-tras-decreto-de-javier-may/"
+  },
+  {
+    "id": "museo-de-cultura-popular-angel-gil-hermida",
+    "nombre": "Museo de Cultura Popular Ángel Enrique Gil Hermida",
+    "categoria": "museo",
+    "descripcion_corta": "Museo de cultura popular e indígena de Tabasco en el centro histórico; entrada libre.",
+    "direccion": "Ignacio Zaragoza 810, Centro, Villahermosa, Tabasco",
+    "lat": 17.99054,
+    "lng": -92.92104,
+    "aliases": [
+      "cultura popular",
+      "Gil Hermida"
+    ],
+    "fuente_url": "https://cultura.tabasco.gob.mx/museo-cultura-popular/",
+    "imagen": "imagenes/museo-de-cultura-popular-angel-gil-hermida.jpg",
+    "imagen_fuente": "https://programadestinosmexico.com/en/museo-de-cultura-popular-villahermosa/"
+  },
+  {
+    "id": "puente-grijalva-i",
+    "nombre": "Puente Grijalva I",
+    "categoria": "punto_referencia",
+    "descripcion_corta": "Puente sobre el río Grijalva en la salida hacia Macuspana / aeropuerto; referencia vial.",
+    "direccion": "México 180, Villahermosa, Tab",
+    "lat": 17.99744779,
+    "lng": -92.91198342,
+    "aliases": [
+      "puente Grijalva",
+      "Tabscoob"
+    ],
+    "fuente_url": "https://www.facebook.com/210295465806669",
+    "imagen": "imagenes/puente-grijalva-i.jpg",
+    "imagen_fuente": null
+  },
+  {
+    "id": "parque-la-polvora",
+    "nombre": "Parque La Pólvora",
+    "categoria": "parque",
+    "descripcion_corta": "Bosque urbano y parque recreativo con laguna, en la zona CICOM / Reforma.",
+    "direccion": "Col. Reforma, Villahermosa, Tabasco",
+    "lat": 17.98121944,
+    "lng": -92.9266498,
+    "aliases": [
+      "La Pólvora",
+      "La Polvora"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/parque-la-polvora.jpg",
+    "imagen_fuente": "https://wanderlog.com/geoInMonth/81957/12/villahermosa-in-december"
+  },
+  {
+    "id": "museo-de-historia-natural",
+    "nombre": "Museo de Historia Natural José Narciso Rovirosa",
+    "categoria": "museo",
+    "descripcion_corta": "Museo de historia natural junto al Parque Tomás Garrido y la Laguna de las Ilusiones.",
+    "direccion": "Blvd. Adolfo Ruiz Cortines, Villahermosa, Tabasco",
+    "lat": 18.00197084,
+    "lng": -92.93349588,
+    "aliases": [
+      "historia natural",
+      "Rovirosa"
+    ],
+    "fuente_url": "https://www.facebook.com/111142400505565",
+    "imagen": "imagenes/museo-de-historia-natural.jpg",
+    "imagen_fuente": "https://app.wanderlog.com/geoInMonth/81957/8/villahermosa-in-august"
+  },
+  {
+    "id": "centro-cultural-villahermosa",
+    "nombre": "Centro Cultural Villahermosa",
+    "categoria": "centro_cultural",
+    "descripcion_corta": "Espacio cultural frente al Parque Juárez, sobre Av. Francisco I. Madero.",
+    "direccion": "Av. Francisco I. Madero s/n, Villahermosa, Tab",
+    "lat": 17.99095236,
+    "lng": -92.91696364,
+    "aliases": [
+      "centro cultural"
+    ],
+    "fuente_url": "https://www.facebook.com/410536169041131",
+    "imagen": "imagenes/centro-cultural-villahermosa.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/centro-presenta-amplia-agenda-cultural-para-marzo/"
+  },
+  {
+    "id": "casa-museo-carlos-pellicer",
+    "nombre": "Casa Museo Carlos Pellicer",
+    "categoria": "museo",
+    "descripcion_corta": "Casa museo del poeta Carlos Pellicer Cámara en el centro histórico.",
+    "direccion": "Narciso Sáenz 203, Villahermosa, Tab",
+    "lat": 17.99022022,
+    "lng": -92.91913746,
+    "aliases": [
+      "casa Pellicer"
+    ],
+    "fuente_url": "https://www.facebook.com/180767139343346",
+    "imagen": "imagenes/casa-museo-carlos-pellicer.jpg",
+    "imagen_fuente": "https://puebloteca.com/es/tabasco/casa-museo-carlos-pellicer-camara"
+  },
+  {
+    "id": "plaza-bicentenario",
+    "nombre": "Plaza Bicentenario",
+    "categoria": "plaza",
+    "descripcion_corta": "Plaza del centro, en Av. 27 de Febrero esquina Independencia.",
+    "direccion": "Av. 27 de Febrero Independencia esquina, Villahermosa, Tab",
+    "lat": 17.98811984,
+    "lng": -92.91946255,
+    "aliases": [
+      "Bicentenario centro"
+    ],
+    "fuente_url": "https://www.facebook.com/203916189723554",
+    "imagen": "imagenes/plaza-bicentenario.jpg",
+    "imagen_fuente": "https://www.tabascohoy.com/villahermosa-tiene-cinco-monumentos-al-despilfarro/"
+  },
+  {
+    "id": "plaza-de-armas",
+    "nombre": "Plaza de Armas",
+    "categoria": "plaza",
+    "descripcion_corta": "Plaza principal e histórica de Villahermosa, frente al Palacio de Gobierno, junto al Malecón.",
+    "direccion": "Centro histórico, Villahermosa, Tabasco",
+    "lat": 17.98673,
+    "lng": -92.9195,
+    "aliases": [
+      "plaza principal",
+      "Palacio de Gobierno",
+      "zócalo"
+    ],
+    "fuente_url": "https://es.wikipedia.org/wiki/Palacio_de_Gobierno_de_Tabasco",
+    "imagen": "imagenes/plaza-de-armas.jpg",
+    "imagen_fuente": "https://www.traveloffpath.com/top-5-reasons-why-travelers-should-visit-tabasco-mexico/"
+  },
+  {
+    "id": "parque-juarez",
+    "nombre": "Parque Benito Juárez",
+    "categoria": "parque",
+    "descripcion_corta": "Parque céntrico y emblemático en Madero esquina Zaragoza, corazón comercial del centro.",
+    "direccion": "Av. Francisco I. Madero esquina Ignacio Zaragoza, Centro, Villahermosa, Tabasco",
+    "lat": null,
+    "lng": null,
+    "aliases": [
+      "Parque Juárez",
+      "Juárez"
+    ],
+    "fuente_url": "https://transparencia.villahermosa.gob.mx/doctos/files/2022/promocion/Parques_urbanos_del%20Municipio_Centro.pdf",
+    "imagen": "imagenes/parque-juarez.jpg",
+    "imagen_fuente": "https://www.mexicoenfotos.com/antiguas/tabasco/villahermosa/parque-juarez-MX14032157831094/4"
+  },
+  {
+    "id": "parque-de-los-guacamayos",
+    "nombre": "Parque de los Guacamayos",
+    "categoria": "parque",
+    "descripcion_corta": "Parque José Domingo Ramírez Garrido, en Paseo Tabasco esquina Gregorio Méndez, col. Jesús García.",
+    "direccion": "Av. Paseo Tabasco esquina Av. Gregorio Méndez Magaña, Col. Jesús García, Villahermosa, Tabasco",
+    "lat": 17.99267,
+    "lng": -92.93335,
+    "aliases": [
+      "Guacamayos",
+      "Ramírez Garrido",
+      "La Jícara"
+    ],
+    "fuente_url": "https://detabascosoy.com/parque-general-jose-domingo-ramirez-garrido/",
+    "imagen": "imagenes/parque-de-los-guacamayos.jpg",
+    "imagen_fuente": "https://somosmas.news/un-recuerdo-de-villahermosa-el-parque-de-los-guacamayos/"
+  },
+  {
+    "id": "parque-bicentenario",
+    "nombre": "Parque Bicentenario (Ciudad Bicentenario)",
+    "categoria": "parque",
+    "descripcion_corta": "Parque de Ciudad Bicentenario, al sur de Villahermosa rumbo a Parrilla.",
+    "direccion": "Ciudad Bicentenario, Centro, Tabasco",
+    "lat": 17.81635,
+    "lng": -92.92252,
+    "aliases": [
+      "Bicentenario",
+      "Cd. Bicentenario"
+    ],
+    "fuente_url": null,
+    "imagen": null,
+    "imagen_fuente": null
+  },
+  {
+    "id": "mirador-de-las-aguilas",
+    "nombre": "Mirador de las Águilas",
+    "categoria": "mirador",
+    "descripcion_corta": "Mirador dentro del Parque Tomás Garrido Canabal con vista a la Laguna de las Ilusiones.",
+    "direccion": "Parque Tomás Garrido Canabal, Villahermosa, Tabasco",
+    "lat": 17.99873,
+    "lng": -92.93496,
+    "aliases": [
+      "mirador",
+      "las Águilas"
+    ],
+    "fuente_url": null,
+    "imagen": "imagenes/mirador-de-las-aguilas.jpg",
+    "imagen_fuente": "https://coverr.co/videos/street-from-above-pacpjcptil"
+  }
+]
