@@ -171,4 +171,3 @@ bindPage=function(){
   const chips=page==="map"&&$(".float-top .chips");
   if(chips){const b=Object.assign(document.createElement("button"),{type:"button",textContent:"📌 Estoy aquí",className:"chip-here"});b.onclick=()=>pickOnMap("origin");chips.prepend(b)}
 };
-start();

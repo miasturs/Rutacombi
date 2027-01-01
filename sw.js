@@ -1,5 +1,5 @@
-const CACHE="rutacombi-shell-v4.1.0.1.2.3";
-const CORE=["./","./index.html","./styles.css","./config.js","./app.js","./legal.js","./mapa-admin.js","./mejoras.js","./data/lugares.json","./data/transbus.json","./manifest.webmanifest","./assets/rutacombi-logo.png"];
+const CACHE="rutacombi-shell-v4.3.1";
+const CORE=["./","./index.html","./styles.css","./config.js","./app.js","./legal.js","./mapa-admin.js","./mejoras.js","./pantallas.js","./data/lugares.json","./data/transbus.json","./manifest.webmanifest","./assets/rutacombi-logo.png"];
 
 self.addEventListener("install",event=>event.waitUntil(
   caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())
